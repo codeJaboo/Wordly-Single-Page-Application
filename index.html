@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordly App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Wordly Dictionary</h1>
+
+    <!-- Search Form -->
+    <form id="searchForm">
+        <label for="wordInput">Search for a word:</label>
+        <input 
+            type="text" 
+            id="wordInput" 
+            placeholder="Enter a word..." 
+            aria-label="Word input"
+            required
+        >
+        <button type="submit">Search</button>
+    </form>
+
+    <!-- Results Section -->
+    <section id="results">
+        <h2>Results</h2>
+
+        <div id="resultCard">
+            <h3 id="word"></h3>
+            <p id="pronunciation"></p>
+            <audio id="audio" controls style="display:none;"></audio>
+            <p id="partOfSpeech"></p>
+            <p id="definition"></p>
+            <p id="example"></p>
+            <p id="synonyms"></p>
+        </div>
+
+        <!-- Error message -->
+        <p id="errorMessage" style="color:red;"></p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+/* Style search area */
+#searchForm {
+  margin-bottom: 20px;
+}
+
+/* Style input */
+#wordInput {
+  padding: 10px;
+}
+
+/* Style results */
+#results {
+  margin-top: 20px;
+}
+
+/* Style result box */
+#resultCard {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+body {
+  background: rgb(8, 0, 255) !important;
+}
